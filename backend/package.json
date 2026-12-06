@@ -6,6 +6,5 @@
   "scripts": {
     "start": "node server.js"
   },
-  "author": "Karma Burris",
-  "license": "ISC"
+  "author": "Karma Burris"
 }
