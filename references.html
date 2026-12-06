@@ -1,3 +1,4 @@
+word
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,29 +31,25 @@
   </nav>
 
   <main>
-
     <h1 class="page-title">References</h1>
 
-    <section>
-      <h2 class="bar-title">AI Prompts Used</h2>
-      <p>I used an AI assistant (Claude, by Anthropic) to help write the code for this site. My prompts are shown
-      below. I limited the code to the HTML, CSS and JavaScript topics from the CIS 2336 lectures, then reviewed
-      and tested every page.</p>
-      <h3>Prompt 1: First version, from my design plan</h3>
-      <pre class="prompt">Imagine that the University of Houston (UH) is planning to open a new student center on the UH Sugar Land campus. You are asked to implement a website for the new student center. [...assignment description and requirements: homepage with a dynamic JavaScript menu and a "Developer Contact" section, FAQ page with 5 collapsible items, room booking form page (5 rooms) with validation, a reference page that shows AI prompts, remote images/video, good UI practices...]
+    <section class="section">
+      <h2 class="bar-title">Example AI Prompts</h2>
 
-Please follow my original design plan.
-(Attached: my Phase 1 Plan & Design PDF.)</pre>
-      <h3>Prompt 2: Match what I learned in class</h3>
-      <pre class="prompt">Please refer to the description & specifications for the web project for overall requirements. This phase focuses on the front-end code. [...submission steps: download the starter zip, rename the folder with my name, put front-end code in the "frontend" subfolder, publish to a public GitHub repository, submit the repository URL...]
+      <h3>Styling the website</h3>
+      <pre class="prompt">Can you style my UH Sugar Land Student Center website to match my Phase 1 design? Use UH red for the header and footer, a white background, and Times New Roman. Make the navigation, buttons, and spacing consistent across the pages. Keep the existing HTML and JavaScript and make the styling changes in styles.css.</pre>
 
-Can you adjust the code to match all the things I've learned so far? Anything beyond the scope of that, please find a work around. I have attached all the curriculum I have learned.
-(Attached: CIS 2336 lecture PDFs, weeks 2-12.)</pre>
-      <h3>Prompt 3: Back-end phase</h3>
-      <pre class="prompt">Please refer to the description & specifications for the web project for overall requirements. This phase focuses on the back-end code. [...Phase 2 instructions: use the same local repository, put the back-end code in the "backend" folder, document it in the main README, commit regularly, submit the GitHub link...]</pre>
-      <h3>Prompt 4: Make it simpler</h3>
-      <pre class="prompt">The code looks too advanced for me. There are so many branches and it seems like way too much. Please make it simpler.</pre>
-      <p class="caption">Add any further prompts here, numbered, so my development process stays documented.</p>
+      <h3>Filling in blank sections</h3>
+      <pre class="prompt">Can you fill in the blank sections I left on my student center website? Write short descriptions for the home page, room descriptions for the reservation page, and answers for the FAQ. Use a clear, welcoming tone like a university website that helps students find what they need. Keep the text I already wrote and use placeholders for details I haven't provided, like hours or reservation policies.</pre>
+
+      <h3>Fixing a layout issue</h3>
+      <pre class="prompt">The reservation form fits on my computer but goes past the edge of the screen on my phone. Can you help me find what is causing that and show me what to change in the CSS?</pre>
+
+      <h3>Debugging the FAQ</h3>
+      <pre class="prompt">The FAQ answers don't show when I click the questions. Can you check whether the JavaScript is adding the right class and whether the CSS is using that class to show the answer?</pre>
+
+      <h3>Running the site locally</h3>
+      <pre class="prompt">PowerShell blocks npm start when I try to run the project in VS Code. How can I start server.js from the backend folder without changing my PowerShell settings?</pre>
     </section>
 
     <section class="section">
