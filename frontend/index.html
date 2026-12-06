@@ -1,1 +1,100 @@
-<!-- start your front-end with this file-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | UH Sugar Land Student Center</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/menu.js"></script>
+  <script src="js/slider.js"></script>
+</head>
+<body id="home">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">UH</span><span class="brand-name">Sugar Land<small>Student Center</small></span>
+      </a>
+    </div>
+  </header>
+
+  <!-- The menu items are added by js/menu.js. The noscript links are a fallback. -->
+  <nav id="main-nav">
+    <div class="wrap">
+      <ul id="menu"></ul>
+      <noscript>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About Us</a> |
+        <a href="reservation.html">Reserve</a> |
+        <a href="faq.html">FAQ</a>
+      </noscript>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- Picture slider from the design plan -->
+    <section class="slider" id="slider">
+      <button type="button" class="arrow" id="prev" aria-label="Previous picture">&lt;</button><div class="slider-area">
+        <img id="slide-img" src="" alt="" width="1000" height="450">
+        <p class="slider-caption" id="slide-caption"></p>
+        <p class="slider-count" id="slide-count"></p>
+      </div><button type="button" class="arrow" id="next" aria-label="Next picture">&gt;</button>
+    </section>
+
+    <section class="section">
+      <h1 class="bar-title">Welcome to the UH Sugar Land Student Center</h1>
+      <p>The new Student Center is a place for the University of Houston Sugar Land community to study,
+      collaborate, attend events and take a break. It brings together bookable meeting rooms, workshop
+      space, a lounge and places to eat in one welcoming building.</p>
+      <p>Use the menu above to learn <a href="about.html">about the center</a>, read the
+      <a href="faq.html">frequently asked questions</a>, or <a href="reservation.html">reserve a room</a>
+      for your study group, student organization or event.</p>
+      <p><a class="btn" href="reservation.html">Reserve a Room</a></p>
+    </section>
+
+    <section class="section">
+      <h2 class="bar-title">Explore the Center</h2>
+      <article class="col-third card"><h3>Study &amp; Collaborate</h3><p>Small study rooms and a collaboration lab for group projects.</p></article>
+      <article class="col-third card"><h3>Workshops &amp; Careers</h3><p>A tech workshop room and event hall for coding sessions and career fairs.</p></article>
+      <article class="col-third card"><h3>Relax &amp; Eat</h3><p>Lounge areas and dining options between classes.</p></article>
+    </section>
+
+    <section class="section video-box">
+      <h2 class="bar-title">Take a Look</h2>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/reXB4GT8iA0?si=dHqkJJrzLJguqTkH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <p><a href="https://www.youtube.com/watch?v=reXB4GT8iA0&t=48s" target="_blank">Watch the video on YouTube</a></p>
+    </section>
+
+    <section class="section">
+      <h2 class="bar-title">Developer Contact</h2>
+      <div class="card">
+        <p><strong>Name:</strong> Karma Burris</p>
+        <p><strong>UH Email:</strong> <a href="mailto:kburris@cougarnet.uh.edu">kburris@cougarnet.uh.edu</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <section class="footer-col">
+        <h2>Contact</h2>
+        <p>Questions? See the <a href="faq.html#contact">FAQ contact area</a> or the
+        <a href="https://www.uh.edu/sugarland/" target="_blank">UH Sugar Land website</a>.</p>
+      </section>
+      <section class="footer-col">
+        <h2>Address</h2>
+        <address>University of Houston at Sugar Land<br>14000 University Blvd.<br>Sugar Land, TX 77479</address>
+      </section>
+      <section class="footer-col">
+        <h2>Social Media</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/UniversityofHouston" target="_blank">Facebook</a></li>
+          <li><a href="https://www.instagram.com/uhouston/" target="_blank">Instagram</a></li>
+          <li><a href="https://www.youtube.com/user/uhouston" target="_blank">YouTube</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="footer-bottom">&copy; 2026 UH Sugar Land Student Center (student project) | <a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>
